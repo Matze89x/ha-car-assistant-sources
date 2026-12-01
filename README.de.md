@@ -9,7 +9,7 @@ Die Paketquelle von [Car Assistant](https://github.com/Matze89x/ha-car-assistant
 ## Was hier drin ist
 - **Integrationen** (kein Programm, nur eine Beschreibung, die die App zeichnet): *Kraftstoff-Additiv* – ein Additiv-Plan, der mit jeder Tankung weiterrückt, mit Erinnerung und Verlauf; *Coding* – die Codierung der Steuergeräte, Werkswert neben aktuell, geänderte Bytes markiert.
 - **Plugins** (Verbindungen nach außen): *Demo connector* spielt eine erfundene Fahrt ab; *Home Assistant* bringt Entitäten aus deinem Home Assistant – eine Wallbox, einen Tracker, die Integration deines Autos – in ein Fahrzeug, für jedes Fahrzeug einzeln, live (braucht Car Assistant ab 0.5.37).
-- **Autos**: die beiden Demo-Autos kommen mit erfundenen Daten in jedem Modul – auch Ausstattung in allen zwölf Bereichen mit jedem Status, Luftdruck (normal und voll beladen), einer eigenen Hinterachse, Widgets (*Aufmerksamkeit*, *Fahrzeugdaten* und *Standort* als ganze Zeile) und einem eigenen Icon.
+- **Autos**: die drei Demo-Autos (ein Diesel, ein Elektroauto und ein Plug-in-Hybrid) kommen mit erfundenen Daten in jedem Modul – auch Ausstattung in allen zwölf Bereichen mit jedem Status, Luftdruck (normal und voll beladen), einer eigenen Hinterachse, Widgets (*Aufmerksamkeit*, *Fahrzeugdaten* und *Standort* als ganze Zeile) und einem eigenen Icon.
 
 ## Aufbau (die feste Regel)
 
@@ -32,7 +32,7 @@ plugins/
 
 ## Autos (`vehicles/`)
 
-`vehicles/index.json` listet Fahrzeug-Sicherungen, `vehicles/<id>.zip` ist eine Sicherung (gemacht mit *Fahrzeugdaten → Dieses Fahrzeug sichern* in Car Assistant). Sie werden unter *Fahrzeug hinzufügen* angeboten und wie eine hochgeladene Sicherung wiederhergestellt. Die zwei Demo-Autos (`demo-diesel`, `demo-electric`) verlangen das Plugin `demo-connector`, das alle 5 Sekunden eine erfundene Fahrt abspielt (siehe seinen Teil `simulation`).
+`vehicles/index.json` listet Fahrzeug-Sicherungen, `vehicles/<id>.zip` ist eine Sicherung (gemacht mit *Fahrzeugdaten → Dieses Fahrzeug sichern* in Car Assistant). Sie werden unter *Fahrzeug hinzufügen* angeboten und wie eine hochgeladene Sicherung wiederhergestellt. Die drei Demo-Autos (`demo-diesel`, `demo-electric`, `demo-hybrid`) verlangen das Plugin `demo-connector`, das alle 5 Sekunden eine erfundene Fahrt abspielt (siehe seinen Teil `simulation`).
 
 ## Eigenes Paket hinzufügen
 
