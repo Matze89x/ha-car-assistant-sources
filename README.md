@@ -7,7 +7,7 @@
 The package source of [Car Assistant](https://github.com/Matze89x/ha-car-assistant): the **integrations** and **plugins** you can install under *Add*. Car Assistant reads this repository only when you press *Update* under *Sources*; it only reads descriptions and never runs anything from here.
 
 ## What is in here
-- **Integrations** (no program, only a description the app draws): *Fuel additive* - an additive plan that moves on with every refuel, with a reminder and a history; *Coding* - the coding of the control units, factory value next to current, changed bytes marked.
+- **Integrations** (no program, only a description the app draws): *Fuel additive* - an additive plan that moves on with every refuel, with a reminder and a history; *Coding* - the coding of the control units, factory value next to current, changed bytes marked; *Breakdown & accident* - an emergency card of your car (image and PDF), checklists for an accident, a breakdown and a fire, contacts and a record of what happened (needs Car Assistant 0.7.22).
 - **Plugins** (connections to the outside): *Demo connector* plays a made-up drive; *Home Assistant* brings entities of your Home Assistant - a wallbox, a tracker, the integration of your car - into a car, for each car on its own, live (needs Car Assistant 0.5.37 or newer).
 - **Cars**: the three demo cars (a diesel, an electric car and a plug-in hybrid) come with made-up data in every module - also equipment in all twelve areas with every status, tyre pressures (normal and loaded), a separate rear axle, widgets (*Attention*, *Vehicle data* and *Position* as a full row) and an icon of their own.
 
