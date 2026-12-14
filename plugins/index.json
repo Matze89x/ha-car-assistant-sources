@@ -4,7 +4,7 @@
       "id": "demo-connector",
       "name": "Demo connector",
       "description": "Plays a made-up drive for a demo car, once every 5 seconds, through the normal interface.",
-      "version": "5",
+      "version": "6",
       "icon": "car-side",
       "l10n": {
         "de": {
@@ -14,6 +14,10 @@
         "pl": {
           "name": "Połączenie demo",
           "description": "Odtwarza dla samochodu demo zmyśloną jazdę: parkuje, ktoś wsiada, jedzie (pozycja się zmienia, zmienia się poziom), zatrzymuje się, ktoś wysiada, czasem z usterką - jeden raport co 5 sekund przez zwykły interfejs, jak prawdziwy podłączony samochód. Wyłącz (Start / Stop), a samochód stoi w miejscu."
+        },
+        "fr": {
+          "name": "Démonstration",
+          "description": "Joue un trajet fictif pour un véhicule de démonstration, toutes les 5 secondes, par l'interface normale."
         }
       }
     },
@@ -21,7 +25,7 @@
       "id": "home-assistant",
       "name": "Home Assistant",
       "description": "Brings entities of your Home Assistant into a car - a wallbox, a tracker, the integration of your car - for each car on its own, live, with units converted. Needs Car Assistant 0.5.37 or newer.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "icon": "home",
       "l10n": {
         "de": {
@@ -29,6 +33,9 @@
         },
         "pl": {
           "description": "Przenosi encje Twojego Home Assistanta do Car Assistant, osobno dla każdego samochodu: integrację samochodu, wallbox, tracker, czujnik. Dla każdego interfejsu wybierasz encję; jednostki są przeliczane, a zmiany docierają od razu. Wymaga Car Assistant 0.5.37 lub nowszego."
+        },
+        "fr": {
+          "description": "Intègre des entités de votre Home Assistant à un véhicule (borne, traceur, intégration de la voiture), véhicule par véhicule, en direct, unités converties. Nécessite Car Assistant 0.5.37."
         }
       }
     },
