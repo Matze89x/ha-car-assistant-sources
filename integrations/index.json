@@ -4,7 +4,7 @@
       "id": "coding",
       "name": "Coding",
       "description": "Coding of the control units: factory value next to current, changed bytes marked, notes, an access code per unit, sub-units, readings, a history and an import of diagnostic logs.",
-      "version": "9",
+      "version": "10",
       "icon": "memory",
       "l10n": {
         "de": {
@@ -25,7 +25,7 @@
       "id": "additive",
       "name": "Additive",
       "description": "Your own plan for fuel additives: which refuel gets which additive (up to four, with name and amount), a question after each refuel - was it added? -, a reminder when the range gets low, and a history with dates and times. Optional, off until you switch it on. Needs Car Assistant 0.5.48.",
-      "version": "7",
+      "version": "8",
       "icon": "oil",
       "l10n": {
         "de": {
@@ -68,7 +68,7 @@
       "id": "tuning",
       "name": "Tuning",
       "description": "Document your build in one place: stages, fitted parts, tune versions with their data, measurements, gearbox changes and approvals. Documentation only - no flash tool. Optional, add it when you need it.",
-      "version": "1",
+      "version": "2",
       "icon": "engine",
       "l10n": {
         "de": {
